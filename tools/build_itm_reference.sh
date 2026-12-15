@@ -9,7 +9,7 @@
 set -euo pipefail
 
 ITM_REPO=https://github.com/NTIA/itm.git
-ITM_COMMIT=183ad95bd813a8be11009df396e1c631356864b2  # master, 2024-09-24
+ITM_COMMIT=62168e686e8af4a234cf3f8067d80b543a5d52ef  # master, 2026-11-24
 
 out_dir=${1:-build/itm-reference}
 src_dir="$out_dir/src"

@@ -14,7 +14,7 @@ SPDX-License-Identifier: MIT AND NTIA-PD
 ## Modifications to the NTIA software
 
 As NTIA's notice requests: this is a modified, derivative work of NTIA/itm (C++,
-master `183ad95bd813a8be11009df396e1c631356864b2`, 2024-09-24). Changes, from
+master `62168e686e8af4a234cf3f8067d80b543a5d52ef`, 2026-11-24). Changes, from
 2026-04 onward:
 
 - translated from C++ to Python (pyitm-ng 0.1.0, 2026-04-15) with a Pythonic API
@@ -57,7 +57,7 @@ SOFTWARE.
 
 SOFTWARE DISCLAIMER / RELEASE
 
-This software was developed by employees of the National Telecommunications and Information Administration (NTIA), an agency of the Federal Government and is provided to you as a public service.  Pursuant to Title 15 United States Code Section 105, works of NTIA employees are not subject to copyright protection within the United States.
+This software was developed by employees of the National Telecommunications and Information Administration (NTIA), an agency of the Federal Government and is provided to you as a public service.  Pursuant to Title 17 United States Code Section 105, works of NTIA employees are not subject to copyright protection within the United States.
 
 The software is provided by NTIA “AS IS.”  NTIA MAKES NO WARRANTY OF ANY KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT AND DATA ACCURACY. NTIA does not warrant or make any representations regarding the use of the software or the results thereof, including but not limited to the correctness, accuracy, reliability or usefulness of the software. 
 

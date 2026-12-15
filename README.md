@@ -117,7 +117,7 @@ ITM_DIFF_EXACT=1 ITM_REFERENCE_LIB=$(tools/build_itm_reference.sh) python3 -m py
 
 ## Numerical fidelity
 
-pyitm-ng reproduces the [NTIA/itm](https://github.com/NTIA/itm) C++ implementation (master `183ad95`) bit for bit: CI compiles the C++ and requires identical `A__db`, warnings and errors on random inputs for all four entry points.
+pyitm-ng reproduces the [NTIA/itm](https://github.com/NTIA/itm) C++ implementation (master `62168e6`) bit for bit: CI compiles the C++ and requires identical `A__db`, warnings and errors on random inputs for all four entry points.
 
 **Where this is verified:** Linux x86_64 and Linux aarch64 (glibc), CPython 3.10 and 3.14, in CI on every change. The reference is the C++ evaluated in plain IEEE arithmetic, with no fused multiply-adds: g++ `-O2 -ffp-contract=off -fcx-fortran-rules`. That is what a stock build produces on x86_64. A stock build on aarch64 does not: there the C++ routes complex division through libgcc's `__divdc3`, which uses FMA, so the C++ disagrees with itself across architectures in the last bit of about 0.02% of p2p paths. pyitm-ng gives the same bits on both architectures and matches the plain-IEEE C++.
 
