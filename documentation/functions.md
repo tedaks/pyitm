@@ -4,7 +4,7 @@
 
 A pure-Python port of the ITS Irregular Terrain Model (Longley-Rice) for radiowave propagation prediction between 20 MHz and 20 GHz. Models three propagation mechanisms: free-space, diffraction, and troposcatter. Library only — no CLI.
 
-**Python:** ≥ 3.10 (CI: 3.10–3.14) | **Dependencies:** NumPy | **Validated:** against the NTIA/itm C++ reference (v1.4 / master `183ad95`) — reference CSVs plus a differential test on random inputs (±0.01 dB)
+**Python:** ≥ 3.10 (CI: 3.10–3.14) | **Dependencies:** NumPy | **Validated:** against the NTIA/itm C++ reference (v1.4 / master `62168e6`) — reference CSVs plus a differential test on random inputs (±0.01 dB)
 
 ---
 

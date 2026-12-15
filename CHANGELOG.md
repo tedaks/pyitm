@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- Follow NTIA/itm's license-citation correction at pin `62168e6` (NTIA notice Title 15 → Title 17); no model changes.
 - **Bit-identical with the C++ on the whole valid input space, not just typical paths.** Fuzzing the full documented ranges (heights to 3000 m, percentiles 0.001–99.999 %, profiles from 2 points, boundary values) found four ways the port crashed or diverged where the C++ returns a result (~370 per 8,000 cases). Fixed:
   - 2-point (1-interval) profiles raised `attempt to get argmax of an empty sequence`; `find_horizons` now returns early like the C++ loop
   - `math.log`/`log10`/`sqrt`/`exp`/`pow`/`sin`/`cos` raised where C libm returns nan/±inf (e.g. Vogler's B_0 < 0 at high antennas → `log10` of a negative number); all scalar math now goes through `pyitm_ng/_cfloat.py` with C semantics, checked against libm in `tests/test_cfloat.py`. Builtin `pow` with a negative base and fractional exponent returned a complex number (latent) and is fixed by the same change
